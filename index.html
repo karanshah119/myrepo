@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women Helpline</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: whitesmoke;
+    }
+    header {
+      background-color: deeppink;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background-color: hotpink;
+      padding: 10px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 40px 20px;
+      margin: 20px auto;
+      max-width: 800px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 0 5px gray;
+    }
+    .helpline-number {
+      font-size: 24px;
+      font-weight: bold;
+      color: crimson;
+      margin: 20px 0;
+    }
+    .btn {
+      background-color: deeppink;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .btn:hover {
+      background-color: mediumvioletred;
+    }
+    .form-container {
+      display: none;
+      margin-top: 20px;
+      text-align: left;
+      max-width: 400px;
+      margin-left: auto;
+      margin-right: auto;
+      background: white;
+      padding: 20px;
+      border: 1px solid lightgray;
+      border-radius: 8px;
+    }
+    .form-container label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    .form-container input, .form-container textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid gray;
+      border-radius: 4px;
+    }
+    footer {
+      background-color: hotpink;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Women Helpline</h1>
+    <p>Support • Safety • Care</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#resources">Resources</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to Women Helpline</h2>
+    <p>We are here to support women in need of safety, guidance, and care.</p>
+    <div class="helpline-number">📞 Helpline: 1091</div>
+    <button class="btn" onclick="showForm()">Get Help</button>
+
+    <div class="form-container" id="helpForm">
+      <h3>Enter Your Details</h3>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label for="address">Address:</label>
+        <textarea id="address" rows="3" placeholder="Enter your address" required></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Our helpline is dedicated to providing immediate support, counseling, and resources for women in need. We work with local organizations to ensure safety and empowerment.</p>
+  </section>
+
+  <section id="resources">
+    <h2>Resources</h2>
+    <ul>
+      <li>Emergency Shelters</li>
+      <li>Legal Aid Services</li>
+      <li>Counseling and Therapy</li>
+      <li>Community Support Groups</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@womenhelpline.org</p>
+    <p>Phone: 1091</p>
+    <p>Address: 123 Safety Street, City Center</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Women Helpline | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function showForm() {
+      document.getElementById("helpForm").style.display = "block";
+    }
+  </script>
+</body>
+</html>
